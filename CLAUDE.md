@@ -118,6 +118,8 @@ JBTS BEI 페이지는 **최근 약 3년만 보여주는 롤링 윈도우**다. �
 - **교본** `reports/CHECKLIST.md` — 지표별 전수 해부 골조. 보고서 품질 기준은 여기가 정본
 - **상태** `reports/state.json` — 지표별 마지막 보고 데이터월. 미러 CSV의 최신 관측월과 비교해 신규 발표를 감지
 - **데이터** `reports/data/*.csv` — GitHub Actions(fred-mirror, 평일 23:05 KST)가 FRED를 미러. 에이전트는 외부망 불필요
+  - ⏰ **예약은 23:05 인데 실제로는 다음 날 아침에 돈다** (2026-11-29 실행 기록으로 확인) — 깃허브가 예약 실행을 늦게 시작한다: 예정보다 늦은 시간 중간값이 8월 0.7 → 9월 3.9 → 10월 5.3 → 11월 8.0시간(11월 실제 시작 = 한국시간 05:46~10:36). 그래서 보고서 대상이 아닌 시리즈는 발표 다음 날 아침에야 사이트에 들어온다(보고서 대상은 에이전트가 발표 직후 `refresh_data.py --tag` 로 올림). 확인: `https://api.github.com/repos/hong2qqu-oss/-/actions/workflows/fred-mirror.yml/runs` 의 `run_started_at`. "미러가 23:05 에 돈다"고 사용자에게 말하지 말 것
+  - 미러가 끝난 시각 = `reports/data/mirror_time.txt`(UTC) → 경제 상황 탭 머리에 한국시간으로 보임. **`reports/data` 에 밑줄(`_`)로 시작하는 이름을 쓰면 GitHub Pages 가 내주지 않는다(404)** — 옛 이름 `_mirror_time.txt` 는 로컬 미리보기에선 보이고 배포본에선 늘 비어 있었다(11-03~11-29). 사이트가 읽는 파일은 밑줄로 시작하지 않게. `rel/_manifest.json` 은 스크립트만 읽으므로 괜찮음
 - **FRED 밖 서베이** `reports/fetch_surveys.py` (2026-10-28) — ISM 제조업(`ISMM_*`, PR Newswire 보도자료 표)·컨퍼런스보드 소비자신뢰(`CB_*`, 보도자료 본문)·리치먼드 연은(`RICH_*`, 연은 공개 엑셀)을 같은 CSV 형식으로. 에이전트가 매 실행 `all`로 부른다. **PR Newswire는 파이썬 urllib 기본 요청을 403으로 막고 curl은 받아줘서 curl 서브프로세스로 받는다**(브라우저 흉내 UA는 쓰지 말 것). 검산 실패 시 그 달은 안 쓴다. 원문은 `.claude/src_cache/`(로컬). 과거 이력은 `--backfill`(ISM 2022-02~, CB 2024-05~, 이미 실행됨)
 - **실행기** `.claude/run_report.ps1` — 작업 스케줄러 "EI 보고서 에이전트"(평일 21:45·22:35·23:40)가 호출, `claude -p` 헤드리스로 작성→커밋→푸시
 - **데이터 갱신·신규 발표 감지는 `reports/refresh_data.py` 한 곳에서 (2026-11-14~)** — 에이전트(2단계·`--tag <태그>`)와 텔레그램 할일봇 감시(`--detect`)가 같이 쓴다. **고용·CPI·PPI 는 노동부(BLS) 공개 API 에서 발표 시각에 바로 받는다**(키 불필요, 미등록 한도 하루 25회 → 일정표상 발표가 지났고 새 달이 아직 없을 때만 부르고 20회에서 멈춤, `.claude/bls_quota.json`). 이유: FRED 는 BLS 자료를 45분~2시간 넘게 늦게 올린다 — 2026-11-06 고용 00:43, 11-13 PPI 00:20 반영이라 22:35·23:40 실행이 '신규 없음'이었고 그 뒤 PC 가 꺼져 두 번 다 보고서가 다음 날로 밀렸다. FRED 이름 ↔ BLS 번호 대응 99종은 `--verify` 로 최근 3년 값이 같은지 검산했다(대응을 고치면 다시 돌릴 것 — `AWHI` 는 …034, …016 이 아님). 그 밖의 지표는 FRED(캐시 우회 `&_=시각`). **어느 원천이든 더 옛 자료로 덮어쓰지 않는다** — 미러 워크플로도 같은 가드(FRED 가 저장소보다 옛것이면 유지). fredgraph 를 curl 로 직접 받아 덮어쓰지 말 것. 실제 지연은 `.claude/release_lag.log` 에 쌓인다
@@ -128,6 +130,15 @@ JBTS BEI 페이지는 **최근 약 3년만 보여주는 롤링 윈도우**다. �
 전패한 적이 있는데 원인은 **Claude CLI OAuth 만료**였다("Failed to authenticate" — 헤드리스는
 로그인을 못 하므로 사용자가 터미널에서 `claude`를 열어 재로그인해야 풀린다).
 스케줄러의 result=0은 ps1 껍데기 종료코드일 뿐이니 믿지 마라.
+
+**로그인은 정해진 날 끝난다 — 쓰는 동안 늘어나지 않는다 (2026-11-29 확인).** `claude auth status --text` 의
+`Sign-in ends: between A and B` 가 그 날짜다(11/4 에 로그인한 것이 11/30~12/3 종료 = 4주쯤). 11/3~4 의 10월 ISM 누락이
+바로 이것이었고, 다음 만료 경고가 11/25 부터 `claude -p` 출력에 찍히고 있었는데 '완료' 때의 출력 머리에만 섞여서 아무도 못 봤다.
+지금은 `run_report.ps1` 이 매 실행마다 `! 로그인 만료 예고 A~B` 줄을 따로 남기고, 할일봇(`econ_alerts.py` `login_notice`)이
+텔레그램으로 미리 알린다(기간마다 처음 한 번 + 이르면 내일일 때 한 번 — 그 이상은 안 보냄). 만료 뒤 CLI 문구
+"Login reached its time limit"·"Login expired" 도 `인증 만료`로 분류한다. **풀 수 있는 건 사용자뿐**(터미널에서
+`claude auth login`) — 경고를 보면 그 자리에서 사용자에게 알릴 것. 무인 작업용 1년 토큰(`claude setup-token` →
+`CLAUDE_CODE_OAUTH_TOKEN`)도 있지만 토큰을 어디 둘지는 사용자가 정할 일이라 아직 안 쓴다.
 
 **같은 증상의 다른 원인 두 가지 (2026-10-05):**
 - **CLI 실행 파일 경로 깨짐** — 데스크톱 앱이 Claude Code를 업데이트하면서 설치 구조가 `claude-code\버전\해시\claude.exe`로 바뀌어 `claude.cmd`가 깨졌다(로그: "내부 또는 외부 명령이 아님"). 지금 `run_report.ps1`은 최신 `claude.exe`를 재귀로 직접 찾는다.
