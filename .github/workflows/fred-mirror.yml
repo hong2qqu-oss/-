@@ -57,7 +57,8 @@ jobs:
             fi
             sleep 0.6   # FRED API 속도 제한(120/분) 여유
           done
-          date -u +"%Y-%m-%dT%H:%M:%SZ" > reports/data/_mirror_time.txt
+          # 2026-11-29: was _mirror_time.txt - GitHub Pages does not serve files whose name starts with an underscore (404 on the site)
+          date -u +"%Y-%m-%dT%H:%M:%SZ" > reports/data/mirror_time.txt
           echo "FRED 완료 (실패 ${fail}건)"
       - name: Fetch release dates and revision history (ALFRED via FRED API)
         # 2026-11-03 경제 상황 탭: 모든 점을 '첫 발표일'에 찍고 클릭하면 수정 전 값 -> reports/data/rel, reports/data/vint

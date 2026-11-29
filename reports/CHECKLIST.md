@@ -3,7 +3,7 @@
 이 문서는 발표일마다 자동 실행되는 보고서 에이전트의 작업 지침이다.
 **데이터는 저장소 안의 `reports/data/<시리즈ID>.csv`에서 읽는다** (형식: `date,value` 한 줄씩, 날짜 오름차순).
 GitHub Actions(fred-mirror, 평일 23:05 KST)가 FRED 공식 API로 미러링해둔 것 — 에이전트는 외부 네트워크가 필요 없다.
-미러 시각은 `reports/data/_mirror_time.txt`. 데이터가 하루 이상 낡았으면 보고서에 그 사실을 명시하라.
+미러 시각은 `reports/data/mirror_time.txt`. 데이터가 하루 이상 낡았으면 보고서에 그 사실을 명시하라.
 **FRED에 없는 서베이 4종(ISM 제조업·컨퍼런스보드 소비자신뢰·리치먼드 연은·캐스 화물)은 `python reports/fetch_surveys.py all`**이 보도자료(PR Newswire)·공개 엑셀에서 받아 같은 형식(`ISMM_*`·`CB_*`·`RICH_*`·`CASS_*`.csv)으로 저장한다. 표 밖의 서술(업종 순위·응답자 발언·구매 계획)은 같은 스크립트가 남기는 원문 `.claude/src_cache/<종류>_<YYYY-MM>.txt`에서 읽는다(로컬 전용 — 원문을 길게 옮겨 적지 말고 요약·짧은 인용만). 스크립트가 검산(ISM 5개 평균=PMI, CB 0.4×현재+0.6×기대=총지수, 리치먼드 가중합=종합)에 실패하면 그 달을 쓰지 않으니, '수집 실패'로 적고 값을 추정하지 마라.
 보고서는 `reports/YYYY-MM-DD_지표.md`로 저장하고 `reports/index.json`에 `{file, date, tag, country, title}` 추가 후 커밋 (country는 US/KR/JP — 사이트가 국가·연도 탭으로 분류함).
 

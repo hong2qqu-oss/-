@@ -5665,8 +5665,9 @@ async function showSituation(ind) {
     new ResizeObserver(() => { const g = SIT.groups['g' + SIT.tab]; if (g && document.getElementById('sit-panel').classList.contains('show')) g.draw(); }).observe(document.getElementById('sit-panel'));
     SIT_R = await sitRates();
     sitLoadBands().then(() => Object.values(SIT.groups).forEach(g => g.draw()));
-    const asof = await sitFetch('reports/data/_mirror_time.txt');
-    document.getElementById('sit-asof').textContent = asof ? '자료 미러 ' + asof.trim().slice(0, 16).replace('T', ' ') + ' UTC · 수정 이력 ALFRED' : '';
+    // 2026-11-29: 이름이 밑줄로 시작하는 파일은 GitHub Pages 가 내주지 않는다(404) → 배포본에서 이 글자가 늘 비어 있었음. mirror_time.txt 로 바꾸고 한국시간으로 보임
+    const asof = await sitFetch('reports/data/mirror_time.txt'), asofT = asof ? new Date(asof.trim()) : null;
+    document.getElementById('sit-asof').textContent = asofT && !isNaN(asofT) ? '자료 미러 ' + new Date(asofT.getTime() + 9 * 3600e3).toISOString().slice(0, 16).replace('T', ' ') + ' (한국시간) · 수정 이력 ALFRED' : '';
   }
   sitNote();
   sitTab(SIT.tab);
