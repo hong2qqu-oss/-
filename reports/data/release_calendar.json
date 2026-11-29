@@ -1,66 +1,6 @@
 {
  "events": [
   {
-   "id": "CLAIMS|release|2026-11-25",
-   "tag": "CLAIMS",
-   "kind": "release",
-   "name": "미국 실업수당 청구",
-   "at": "2026-11-25T13:30:00Z",
-   "kst": "2026-11-25 22:30",
-   "note": "",
-   "est": false
-  },
-  {
-   "id": "DURABLE|release|2026-11-25",
-   "tag": "DURABLE",
-   "kind": "release",
-   "name": "미국 내구재 수주 (속보)",
-   "at": "2026-11-25T13:30:00Z",
-   "kst": "2026-11-25 22:30",
-   "note": "",
-   "est": false
-  },
-  {
-   "id": "GDP|release|2026-11-25",
-   "tag": "GDP",
-   "kind": "release",
-   "name": "미국 GDP",
-   "at": "2026-11-25T13:30:00Z",
-   "kst": "2026-11-25 22:30",
-   "note": "",
-   "est": false
-  },
-  {
-   "id": "PCE|release|2026-11-25",
-   "tag": "PCE",
-   "kind": "release",
-   "name": "미국 PCE 물가·개인소득",
-   "at": "2026-11-25T13:30:00Z",
-   "kst": "2026-11-25 22:30",
-   "note": "",
-   "est": false
-  },
-  {
-   "id": "HOMESALES|release|2026-11-25",
-   "tag": "HOMESALES",
-   "kind": "release",
-   "name": "미국 신규주택판매",
-   "at": "2026-11-25T15:00:00Z",
-   "kst": "2026-11-26 00:00",
-   "note": "",
-   "est": false
-  },
-  {
-   "id": "BOK|release|2026-11-26",
-   "tag": "BOK",
-   "kind": "release",
-   "name": "한국은행 금통위 기준금리 결정",
-   "at": "2026-11-26T01:00:00Z",
-   "kst": "2026-11-26 10:00",
-   "note": "오전 10시 무렵",
-   "est": true
-  },
-  {
    "id": "ISM|release|2026-12-01",
    "tag": "ISM",
    "kind": "release",
@@ -372,5 +312,5 @@
   }
  ],
  "fail": [],
- "updated": "2026-11-27T00:01:51Z"
+ "updated": "2026-11-29T07:26:56Z"
 }
