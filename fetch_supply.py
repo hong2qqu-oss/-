@@ -76,12 +76,18 @@ def load_keys():
 
 # ── 현물: 키움 ──────────────────────────────────────────────
 def kiwoom_token():
-    r = requests.post(f"{KIWOOM}/oauth2/token", json={
-        "grant_type": "client_credentials",
-        "appkey": os.environ["KIWOOM_APP_KEY"], "secretkey": os.environ["KIWOOM_APP_SECRET"],
-    }, headers={"Content-Type": "application/json;charset=UTF-8"}, timeout=30)
-    t = r.json().get("token")
-    if not t: raise SystemExit(f"키움 토큰 실패: {r.text}")
+    for k in ("KIWOOM_APP_KEY", "KIWOOM_APP_SECRET"):
+        if not os.environ.get(k):
+            raise SystemExit(f"키움 키 없음: {k} (매매일지 .env 확인)")
+    try:
+        r = requests.post(f"{KIWOOM}/oauth2/token", json={
+            "grant_type": "client_credentials",
+            "appkey": os.environ["KIWOOM_APP_KEY"], "secretkey": os.environ["KIWOOM_APP_SECRET"],
+        }, headers={"Content-Type": "application/json;charset=UTF-8"}, timeout=30)
+    except Exception as e:
+        raise SystemExit(f"키움 토큰 요청 실패: {type(e).__name__} {e}")
+    t = r.json().get("token") if r.text.lstrip().startswith("{") else None
+    if not t: raise SystemExit(f"키움 토큰 실패: HTTP {r.status_code} {r.text[:200]}")
     return t
 
 def fetch_spot(tok, dd):
@@ -268,4 +274,18 @@ def main():
     log("===== 끝 =====")
 
 if __name__ == "__main__":
-    main()
+    # 어떤 이유로 죽든 로그에 사유를 남긴다. 예전엔 main() 앞부분(키 로드·키움 토큰)에서
+    # 죽으면 supply_run.log 에 "===== 시작 ====="만 남아 원인 추적이 불가능했다.
+    try:
+        main()
+    except SystemExit as e:
+        if e.code not in (0, None):
+            log(f"중단: {e.code}")
+            log("===== 끝(실패) =====")
+        raise
+    except BaseException as e:
+        import traceback
+        log(f"예외: {type(e).__name__} {e}"[:300])
+        log("  " + " | ".join(traceback.format_exc().strip().splitlines())[-400:])
+        log("===== 끝(실패) =====")
+        raise
