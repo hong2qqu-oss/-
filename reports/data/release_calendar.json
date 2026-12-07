@@ -1,26 +1,6 @@
 {
  "events": [
   {
-   "id": "ISM|release|2026-12-01",
-   "tag": "ISM",
-   "kind": "release",
-   "name": "ISM 제조업 PMI",
-   "at": "2026-12-01T15:00:00Z",
-   "kst": "2026-12-02 00:00",
-   "note": "발표 규칙으로 잡은 날짜",
-   "est": true
-  },
-  {
-   "id": "ADP|release|2026-12-02",
-   "tag": "ADP",
-   "kind": "release",
-   "name": "ADP 민간고용",
-   "at": "2026-12-02T13:15:00Z",
-   "kst": "2026-12-02 22:15",
-   "note": "",
-   "est": false
-  },
-  {
    "id": "CLAIMS|release|2026-12-03",
    "tag": "CLAIMS",
    "kind": "release",
@@ -319,8 +299,18 @@
    "kst": "2027-02-17 04:00",
    "note": "회의 3주 뒤 규칙",
    "est": true
+  },
+  {
+   "id": "FOMC_MINUTES|release|2027-02-17",
+   "tag": "FOMC_MINUTES",
+   "kind": "release",
+   "name": "FOMC 의사록 (1/27 회의)",
+   "at": "2027-02-17T19:00:00Z",
+   "kst": "2027-02-18 04:00",
+   "note": "회의 3주 뒤 규칙",
+   "est": true
   }
  ],
  "fail": [],
- "updated": "2026-12-02T15:36:11Z"
+ "updated": "2026-12-05T01:14:24Z"
 }
