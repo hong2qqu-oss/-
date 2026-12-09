@@ -13,12 +13,18 @@ FOMC 문서 수집기 — 성명문·이행 노트·의장 기자회견 녹취�
 
 check 출력:
   NEW_STATEMENT 2026-10-28 presconf=full-preliminary|opening-preliminary|missing days=N
+  FOMC_PC_READY 2026-12-09 presconf=full-preliminary      # 이미 쓴 결정 보고서에 문답을 보강할 때가 됨
+  FOMC_PC_PENDING 2026-12-09 presconf=opening-preliminary days=N   # 문답 녹취 아직 — 할 일 없음
   NEW_MINUTES 2026-09-16 released=2026-10-07
   NEW_JACKSONHOLE 2026-08-28 (연사·제목)
   NO_FOMC_NEW
 기자회견 녹취록은 회견 직후엔 모두발언만 담긴 PDF가 먼저 올라오고, 몇 시간~하루 뒤 같은 주소가 문답까지 담긴
 완성본으로 바뀐다. 연준은 완성본에도 몇 주씩 'PRELIMINARY' 표시를 붙여 두므로 표시가 아니라 **문답이 들어 있나
-(presconf=full-…)**로 판단한다 — full 이면 바로 쓴다. 회의 3일이 지나도 opening 뿐이면 있는 것으로 쓰고 그 사실을 적는다.
+(presconf=full-…)**로 판단한다.
+**2단계로 쓴다 (2026-12-10~)** — NEW_STATEMENT 면 녹취 상태와 상관없이 그 자리에서 결정 보고서를 쓴다(state.FOMC = 날짜).
+문답이 들어 있었으면 state.FOMC_PC 도 그 날짜로, 모두발언뿐이었으면 FOMC_PC 는 그대로 둔다 → 이후 실행에서
+FOMC_PC_READY 가 나오면 같은 보고서에 문답 표·전문 번역을 보강하고 FOMC_PC = 날짜.
+(12/9 회의: 성명 5시간 뒤에도 보고서가 없어 사용자 질책 "FOMC도 안오는데 뭐하자는거야" — 문답을 기다리느라 안 쓰던 규칙을 없앰)
 """
 import argparse, difflib, io, json, os, re, subprocess, sys
 from datetime import date, datetime, timedelta, timezone
@@ -235,6 +241,17 @@ def cmd_check():
             days = (date.fromisoformat(today) - date.fromisoformat(d)).days
             print(f"NEW_STATEMENT {d} presconf={status} days={days}")
             found = True
+    # 2단계의 둘째: 결정 보고서는 이미 썼는데(state.FOMC) 문답이 아직 안 들어간 회의(state.FOMC_PC 가 더 옛날)
+    last = st.get("FOMC", "")
+    if last and st.get("FOMC_PC", last) < last:
+        days = (date.fromisoformat(today) - date.fromisoformat(last)).days
+        if days <= 21:                      # 3주가 지나도 문답본이 없으면 더 묻지 않는다(의사록이 나올 때)
+            status, _ = presconf(last)
+            if status.startswith("full"):
+                print(f"FOMC_PC_READY {last} presconf={status}")
+                found = True
+            else:
+                print(f"FOMC_PC_PENDING {last} presconf={status} days={days} (문답 녹취 아직 — 할 일 없음)")
     for d, rel in sorted(mins.items()):
         if d > st.get("FOMC_MINUTES", "0000") and rel <= today:
             print(f"NEW_MINUTES {d} released={rel}")
