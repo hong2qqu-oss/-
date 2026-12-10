@@ -77,19 +77,43 @@ def calendar():
     return stmts, minutes
 
 
-def upcoming(after):
-    """일정 페이지 본문의 'December 8-9*' 같은 줄에서 아직 성명문이 없는 다음 회의 날짜(둘째 날)를 찾는다."""
-    t = re.sub(r"\s+", " ", page_text(get(CAL)))
+def parse_meetings(t):
+    """일정 페이지 본문(공백 정리된 글) → [(회의 둘째 날 = 성명 발표일, 경제전망 여부, 전략 회의 여부)].
+    'December 8-9*' 같은 회의 줄만 읽는다. 뒤에 ', 연도'가 붙은 날짜는 회의가 아니다 — 2026-12-10 까지는 이것까지 회의로 읽어서
+    의사록 공개일('Released November 18, 2026' → 가짜 11/18 회의 → 3주 뒤 12/9 가짜 의사록), 다음다음 해 예고
+    ('A two-day meeting is scheduled for January 25-26, 2028' → 2027 칸의 가짜 1/26 회의), 'Last Update: December 09, 2026' 이
+    일정표에 들어갔다. 별표가 없는 해는 각주('The March, June, … meetings are associated with a Summary of Economic Projections')로
+    경제전망 회의를 읽고, 'Monetary Policy Strategy Meeting' 이 붙은 회의는 금리 표결·성명문이 없는 전략 회의다."""
+    mon_re = "|".join(k.capitalize() for k in MONTHS)
     out = []
     for blk in re.finditer(r"(\d{4}) FOMC Meetings(.*?)(?=\d{4} FOMC Meetings|$)", t):
-        y = int(blk.group(1))
-        for m in re.finditer(r"\b(" + "|".join(k.capitalize() for k in MONTHS) + r")(?:/(\w+))? (\d{1,2})(?:-(\d{1,2}))?(\*)?", blk.group(2)):
+        y, body = int(blk.group(1)), blk.group(2)
+        note = re.search(r"The ([A-Za-z, ]+?) meetings are associated with a Summary of Economic Projections", body)
+        sep_months = {MONTHS[w.lower()] for w in re.findall(r"[A-Za-z]+", note.group(1)) if w.lower() in MONTHS} if note else set()
+        for m in re.finditer(r"\b(" + mon_re + r")(?:/(\w+))? (\d{1,2})(?:-(\d{1,2}))?(\*)?", body):
+            tail = body[m.end():m.end() + 60]
+            if re.match(r"\s*,\s*\d{4}", tail):
+                continue
             end_mon = m.group(2) if m.group(2) and m.group(2).lower() in MONTHS else m.group(1)   # 'April/May 30-1' 은 둘째 달
             mon = MONTHS[end_mon.lower()]
-            d = date(y, mon, int(m.group(4) or m.group(3))).isoformat()
-            if d > after:
-                out.append(d + (" (경제전망 포함)" if m.group(5) else ""))
-    return sorted(set(out))[0] if out else "일정 미공개"
+            try:
+                d = date(y, mon, int(m.group(4) or m.group(3)))
+            except ValueError:
+                continue
+            out.append((d, bool(m.group(5)) or mon in sep_months, tail.strip().startswith("Monetary Policy Strategy Meeting")))
+    return sorted(set(out))
+
+
+def meetings():
+    return parse_meetings(re.sub(r"\s+", " ", page_text(get(CAL))))
+
+
+def upcoming(after):
+    """아직 성명문이 없는 다음 회의 날짜(둘째 날)."""
+    for d, sep, strategy in meetings():
+        if d.isoformat() > after:
+            return d.isoformat() + (" (전략 회의 — 금리 결정·성명문 없음)" if strategy else " (경제전망 포함)" if sep else "")
+    return "일정 미공개"
 
 
 def today_et():

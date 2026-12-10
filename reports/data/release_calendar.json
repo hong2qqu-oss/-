@@ -11,16 +11,6 @@
    "est": false
   },
   {
-   "id": "FOMC_MINUTES|release|2026-12-09",
-   "tag": "FOMC_MINUTES",
-   "kind": "release",
-   "name": "FOMC 의사록 (11/18 회의)",
-   "at": "2026-12-09T19:00:00Z",
-   "kst": "2026-12-10 04:00",
-   "note": "회의 3주 뒤 규칙",
-   "est": true
-  },
-  {
    "id": "CLAIMS|release|2026-12-10",
    "tag": "CLAIMS",
    "kind": "release",
@@ -231,16 +221,6 @@
    "est": true
   },
   {
-   "id": "FOMC|release|2027-01-26",
-   "tag": "FOMC",
-   "kind": "release",
-   "name": "FOMC 금리 결정",
-   "at": "2027-01-26T19:00:00Z",
-   "kst": "2027-01-27 04:00",
-   "note": "의장 기자회견 30분 뒤",
-   "est": false
-  },
-  {
    "id": "FOMC|release|2027-01-27",
    "tag": "FOMC",
    "kind": "release",
@@ -268,16 +248,6 @@
    "at": "2027-02-01T15:00:00Z",
    "kst": "2027-02-02 00:00",
    "note": "발표 규칙으로 잡은 날짜",
-   "est": true
-  },
-  {
-   "id": "FOMC_MINUTES|release|2027-02-16",
-   "tag": "FOMC_MINUTES",
-   "kind": "release",
-   "name": "FOMC 의사록 (1/26 회의)",
-   "at": "2027-02-16T19:00:00Z",
-   "kst": "2027-02-17 04:00",
-   "note": "회의 3주 뒤 규칙",
    "est": true
   },
   {
@@ -312,5 +282,5 @@
   }
  ],
  "fail": [],
- "updated": "2026-12-09T23:45:29Z"
+ "updated": "2026-12-10T04:47:14Z"
 }

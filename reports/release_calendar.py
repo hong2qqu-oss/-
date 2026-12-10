@@ -105,19 +105,9 @@ def last_tue(y, mo):
 
 def fomc(years):
     import fetch_fomc as F
-    t = re.sub(r"\s+", " ", F.page_text(F.get(F.CAL)))
-    out = []
-    for blk in re.finditer(r"(\d{4}) FOMC Meetings(.*?)(?=\d{4} FOMC Meetings|$)", t):
-        y = int(blk.group(1))
-        if y not in years:
-            continue
-        for m in re.finditer(r"\b(" + "|".join(k.capitalize() for k in F.MONTHS) + r")(?:/(\w+))? (\d{1,2})(?:-(\d{1,2}))?(\*)?", blk.group(2)):
-            mon = F.MONTHS[(m.group(2) if m.group(2) and m.group(2).lower() in F.MONTHS else m.group(1)).lower()]
-            try:
-                out.append((date(y, mon, int(m.group(4) or m.group(3))), bool(m.group(5))))
-            except ValueError:
-                pass
-    return sorted(set(out))
+    # 회의 줄 읽기는 fetch_fomc.parse_meetings 한 곳에서 (의사록 공개일·다음다음 해 예고를 회의로 잘못 읽던 것 2026-12-10 고침).
+    # 전략 회의(금리 표결·성명문 없음)는 발표 일정이 아니므로 뺀다.
+    return [(d, sep) for d, sep, strategy in F.meetings() if d.year in years and not strategy]
 
 
 def boj():
