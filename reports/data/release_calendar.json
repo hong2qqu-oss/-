@@ -1,46 +1,6 @@
 {
  "events": [
   {
-   "id": "FOMC|release|2026-12-09",
-   "tag": "FOMC",
-   "kind": "release",
-   "name": "FOMC 금리 결정 (경제전망 포함)",
-   "at": "2026-12-09T19:00:00Z",
-   "kst": "2026-12-10 04:00",
-   "note": "의장 기자회견 30분 뒤",
-   "est": false
-  },
-  {
-   "id": "CLAIMS|release|2026-12-10",
-   "tag": "CLAIMS",
-   "kind": "release",
-   "name": "미국 실업수당 청구",
-   "at": "2026-12-10T13:30:00Z",
-   "kst": "2026-12-10 22:30",
-   "note": "",
-   "est": false
-  },
-  {
-   "id": "CPI|release|2026-12-10",
-   "tag": "CPI",
-   "kind": "release",
-   "name": "미국 CPI",
-   "at": "2026-12-10T13:30:00Z",
-   "kst": "2026-12-10 22:30",
-   "note": "",
-   "est": false
-  },
-  {
-   "id": "FREIGHT|release|2026-12-10",
-   "tag": "FREIGHT",
-   "kind": "release",
-   "name": "캐스 화물운송지수",
-   "at": "2026-12-10T14:00:00Z",
-   "kst": "2026-12-10 23:00",
-   "note": "공식 시각 비공개 — 오전 중",
-   "est": false
-  },
-  {
    "id": "BOK_MINUTES|release|2026-12-15",
    "tag": "BOK_MINUTES",
    "kind": "release",
@@ -292,5 +252,5 @@
   }
  ],
  "fail": [],
- "updated": "2026-12-11T01:29:51Z"
+ "updated": "2026-12-13T01:43:10Z"
 }
