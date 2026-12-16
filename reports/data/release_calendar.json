@@ -1,6 +1,16 @@
 {
  "events": [
   {
+   "id": "FREIGHT|release|2026-12-14",
+   "tag": "FREIGHT",
+   "kind": "release",
+   "name": "캐스 화물운송지수",
+   "at": "2026-12-14T14:00:00Z",
+   "kst": "2026-12-14 23:00",
+   "note": "공식 시각 비공개 — 오전 중",
+   "est": false
+  },
+  {
    "id": "BOK_MINUTES|release|2026-12-15",
    "tag": "BOK_MINUTES",
    "kind": "release",
@@ -252,5 +262,5 @@
   }
  ],
  "fail": [],
- "updated": "2026-12-13T01:43:10Z"
+ "updated": "2026-12-15T14:50:35Z"
 }
