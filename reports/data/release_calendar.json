@@ -1,36 +1,6 @@
 {
  "events": [
   {
-   "id": "FREIGHT|release|2026-12-14",
-   "tag": "FREIGHT",
-   "kind": "release",
-   "name": "캐스 화물운송지수",
-   "at": "2026-12-14T14:00:00Z",
-   "kst": "2026-12-14 23:00",
-   "note": "공식 시각 비공개 — 오전 중",
-   "est": false
-  },
-  {
-   "id": "BOK_MINUTES|release|2026-12-15",
-   "tag": "BOK_MINUTES",
-   "kind": "release",
-   "name": "금통위 의사록 (11/26 회의)",
-   "at": "2026-12-15T07:00:00Z",
-   "kst": "2026-12-15 16:00",
-   "note": "회의 2주 뒤 첫 화요일 규칙",
-   "est": true
-  },
-  {
-   "id": "PPI|release|2026-12-15",
-   "tag": "PPI",
-   "kind": "release",
-   "name": "미국 PPI",
-   "at": "2026-12-15T13:30:00Z",
-   "kst": "2026-12-15 22:30",
-   "note": "",
-   "est": false
-  },
-  {
    "id": "RETAIL|release|2026-12-16",
    "tag": "RETAIL",
    "kind": "release",
@@ -259,8 +229,18 @@
    "kst": "2027-02-24 00:00",
    "note": "발표 규칙으로 잡은 날짜",
    "est": true
+  },
+  {
+   "id": "ISM|release|2027-03-01",
+   "tag": "ISM",
+   "kind": "release",
+   "name": "ISM 제조업 PMI",
+   "at": "2027-03-01T15:00:00Z",
+   "kst": "2027-03-02 00:00",
+   "note": "발표 규칙으로 잡은 날짜",
+   "est": true
   }
  ],
  "fail": [],
- "updated": "2026-12-15T14:50:35Z"
+ "updated": "2026-12-18T00:14:44Z"
 }
