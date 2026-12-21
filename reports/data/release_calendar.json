@@ -1,46 +1,6 @@
 {
  "events": [
   {
-   "id": "RETAIL|release|2026-12-16",
-   "tag": "RETAIL",
-   "kind": "release",
-   "name": "미국 소매판매",
-   "at": "2026-12-16T13:30:00Z",
-   "kst": "2026-12-16 22:30",
-   "note": "",
-   "est": false
-  },
-  {
-   "id": "CAPUTIL|release|2026-12-16",
-   "tag": "CAPUTIL",
-   "kind": "release",
-   "name": "미국 산업생산·설비가동률",
-   "at": "2026-12-16T14:15:00Z",
-   "kst": "2026-12-16 23:15",
-   "note": "",
-   "est": false
-  },
-  {
-   "id": "CLAIMS|release|2026-12-17",
-   "tag": "CLAIMS",
-   "kind": "release",
-   "name": "미국 실업수당 청구",
-   "at": "2026-12-17T13:30:00Z",
-   "kst": "2026-12-17 22:30",
-   "note": "",
-   "est": false
-  },
-  {
-   "id": "BOJ|release|2026-12-18",
-   "tag": "BOJ",
-   "kind": "release",
-   "name": "일본은행 금리 결정",
-   "at": "2026-12-18T03:00:00Z",
-   "kst": "2026-12-18 12:00",
-   "note": "회의 끝나는 대로 — 보통 정오 전후",
-   "est": true
-  },
-  {
    "id": "RICHMOND|release|2026-12-22",
    "tag": "RICHMOND",
    "kind": "release",
@@ -242,5 +202,5 @@
   }
  ],
  "fail": [],
- "updated": "2026-12-18T00:14:44Z"
+ "updated": "2026-12-21T06:00:34Z"
 }
