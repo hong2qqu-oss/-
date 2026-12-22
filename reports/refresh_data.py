@@ -102,16 +102,36 @@ def load_json(path, default):
 
 
 # ── 원천: FRED ──
+class FredDown(Exception):
+    """FRED 가 이 PC 를 막았거나(403·429) 연달아 응답이 없다 — 이번 실행에선 FRED 를 더 부르지 않는다."""
+
+
+_fred = {"down": "", "fails": 0}
+FRED_FAIL_MAX = 2        # 연달아 이만큼 못 받으면 나머지 시리즈는 건너뜀
+
+
 def fred_rows(fid):
+    """2026-12-19~21: FRED(아카마이)가 이 PC 를 403 으로 막았는데 시리즈마다 3번씩 다시 두드려 감지 한 번이 5분을 넘겼고
+    (봇 시간 초과 330번), 실패하면 6분마다 또 36번씩 두드렸다. 막힌 걸 알면 그 실행에선 바로 그만둔다."""
+    if _fred["down"]:
+        raise FredDown(_fred["down"])
     u = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=%s&_=%d" % (fid, int(time.time()))   # 약 7분 캐시 우회
-    for i in range(3):
+    for i in range(2):
         try:
             t = urllib.request.urlopen(u, timeout=40).read().decode("utf-8", "replace")
+            _fred["fails"] = 0
             break
-        except Exception:
-            if i == 2:
+        except Exception as ex:
+            code = getattr(ex, "code", None)
+            if code in (403, 429):
+                _fred["down"] = "HTTP %d 차단" % code
+                raise FredDown(_fred["down"])
+            if i == 1:
+                _fred["fails"] += 1
+                if _fred["fails"] >= FRED_FAIL_MAX:
+                    _fred["down"] = "연달아 %d번 응답 없음(%s)" % (_fred["fails"], type(ex).__name__)
                 raise
-            time.sleep(2 + 3 * i)
+            time.sleep(2)
     rows = {}
     for l in t.strip().split("\n")[1:]:
         c = l.strip().split(",")
@@ -307,6 +327,9 @@ def refresh(detect_only=False, only=None):
             print("· " + n)
     for t, last in new:
         print("NEW %s %s %s" % (t, last if t == "CLAIMS" else last[:7], src.get(t, "파일")))
+    if _fred["down"]:
+        # 할일봇이 이 줄을 보고 텔레그램으로 알린다. FRED 로만 받는 지표(내구재·GDP·PCE·소매·가동률·실업청구 등)는 지금 감지 못 함
+        print("FRED_DOWN %s" % _fred["down"])
     if not new and not detect_only:
         print("NO_NEW_DATA")
     return new
@@ -338,6 +361,8 @@ def refresh_tag(tag):
     bad = [f for f, s in done.items() if "fail" in s or "empty" in s]
     if bad:
         print("· 수집 실패(기존 파일 유지): " + " ".join(bad))
+    if _fred["down"]:
+        print("FRED_DOWN %s" % _fred["down"])
 
 
 def verify():
