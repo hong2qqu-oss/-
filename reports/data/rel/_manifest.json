@@ -1,155 +1,155 @@
 {
 "A091RC1Q027SBEA": {
 "est": 263,
-"hash": "cbc8298c98d5f10e2c544954af43525b",
+"hash": "a7fc0f49bc1e3903e0c30c3be345ef17",
 "lag": 29.0,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:08:32"
+"src": "api",
+"t": "2026-12-23T20:04:52"
 },
 "A679RC1Q027SBEA": {
 "est": 263,
-"hash": "88600e014c354d20d8f825c92584e05c",
+"hash": "74d2830ba0af29fa967e76c58429a5b0",
 "lag": 29.0,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:06:55"
+"src": "api",
+"t": "2026-12-23T20:03:53"
 },
 "A679RX1Q020SBEA": {
 "est": 71,
-"hash": "129ce413575cde786b0806e03e534414",
+"hash": "7597b977c9c7503af73fb692721bf154",
 "lag": 29.0,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:06:35"
+"src": "api",
+"t": "2026-12-23T20:03:44"
 },
 "A822RY2Q224SBEA": {
 "est": 262,
-"hash": "d1b02e241c4b6dc4883d3cd48ab778f8",
+"hash": "718a186e77e43e981567071769f992f7",
 "lag": 29.0,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:08:14"
+"src": "api",
+"t": "2026-12-23T20:04:44"
 },
 "B009RC1Q027SBEA": {
 "est": 263,
-"hash": "013caf8ce0b9d1ef1fdd69c07cae9efe",
+"hash": "9f0259fdd4919f2411b17965de455080",
 "lag": 29.0,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:06:50"
+"src": "api",
+"t": "2026-12-23T20:03:51"
 },
 "B009RX1Q020SBEA": {
 "est": 71,
-"hash": "dce29728482d166be436b47fa6974fea",
+"hash": "833acad136d930bfed78ceeddfe8a6fa",
 "lag": 29.0,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:06:30"
+"src": "api",
+"t": "2026-12-23T20:03:42"
 },
 "B852RC1Q027SBEA": {
 "est": 183,
-"hash": "815834321081d9eec8dd656ea7ac3f3c",
+"hash": "a070274cc5330367eb34e182ba27a2e1",
 "lag": 29.0,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T22:38:25"
+"src": "api",
+"t": "2026-12-23T20:04:20"
 },
 "B935RC1Q027SBEA": {
 "est": 215,
-"hash": "16e7fe2e7a6101d19c8849cbc7e0e555",
+"hash": "43eb4768810d15d6593d051a0fabd24d",
 "lag": 29.0,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:06:57"
+"src": "api",
+"t": "2026-12-23T20:03:54"
 },
 "B935RX1Q020SBEA": {
 "est": 68,
-"hash": "f4e58574e1f22cc645b58e591e93b903",
+"hash": "c02ad9188d519f73a64eeb2e408f6729",
 "lag": 28,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:06:37"
+"src": "api",
+"t": "2026-12-23T20:03:45"
 },
 "BOGMBASE": {
 "est": 653,
-"hash": "ee932be04da22cad4a0660b6dc9fba76",
+"hash": "ef5e173e5ac17a55b64889cdd0f760dd",
 "lag": 23.0,
 "last": "2026-11-01",
-"src": "alfred",
-"t": "2026-12-23T09:06:12"
+"src": "api",
+"t": "2026-12-23T20:03:34"
 },
 "BOPGSTB": {
 "est": 58,
-"hash": "1c35d21831ec7d23ef2e5075f21b4eda",
+"hash": "5bc68e01966f83115ef43a81c0d15df6",
 "lag": 36.0,
 "last": "2026-10-01",
-"src": "alfred",
-"t": "2026-12-23T09:07:43"
+"src": "api",
+"t": "2026-12-23T20:04:29"
 },
 "BOPGTB": {
 "est": 58,
-"hash": "40017bf3cbb921c06ac9c5544a748fda",
+"hash": "df96a96244aafb5a2b44ad4ffd7eda30",
 "lag": 36.0,
 "last": "2026-10-01",
-"src": "alfred",
-"t": "2026-12-23T09:07:49"
+"src": "api",
+"t": "2026-12-23T20:04:32"
 },
 "BOPSTB": {
 "est": 58,
-"hash": "3334b56f7681730e7c39a1b5d9028c1b",
+"hash": "a8ff6ac3973f0375f99816f98722dbbc",
 "lag": 36.0,
 "last": "2026-10-01",
-"src": "alfred",
-"t": "2026-12-23T09:07:51"
+"src": "api",
+"t": "2026-12-23T20:04:33"
 },
 "BOPTEXP": {
 "est": 217,
-"hash": "e92dd4ad6f6edba96847680c5e792c6b",
+"hash": "6cfc64e467e2cdf690786e82106d80b0",
 "lag": 36.0,
 "last": "2026-10-01",
-"src": "alfred",
-"t": "2026-12-23T09:07:53"
+"src": "api",
+"t": "2026-12-23T20:04:34"
 },
 "BOPTIMP": {
 "est": 217,
-"hash": "f250c52fdbfbaf23640653615364fc64",
+"hash": "34d98f2e3416f7472068c5ccdfab9f1d",
 "lag": 36.0,
 "last": "2026-10-01",
-"src": "alfred",
-"t": "2026-12-23T09:07:56"
+"src": "api",
+"t": "2026-12-23T20:04:35"
 },
 "CBI": {
 "est": 32,
-"hash": "a23aa12739956f9d2dac45c3d229acf1",
+"hash": "d48a1c9f7adc4b182984659ad9b8472c",
 "lag": 29.0,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:06:46"
+"src": "api",
+"t": "2026-12-23T20:03:49"
 },
 "CBIC1": {
 "est": 46,
-"hash": "8eaee1f557634fb9535020e06b17cee5",
+"hash": "faa6e59340e9383ac8518437ce66e0f3",
 "lag": 29.0,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:06:27"
+"src": "api",
+"t": "2026-12-23T20:03:40"
 },
 "CCSA": {
 "est": 2225,
-"hash": "a9bae4e144c80f6ddf7fa0836690da2d",
+"hash": "5e7657fffe812e37b2f996b11a44471b",
 "lag": 12.0,
 "last": "2026-12-05",
-"src": "alfred",
-"t": "2026-12-23T09:04:01"
+"src": "api",
+"t": "2026-12-23T20:02:03"
 },
 "CES0500000003": {
 "est": 59,
-"hash": "80fe37794b0869992082974f560ffe99",
+"hash": "2832a46221c4b09d2ac8dd5e026fc45f",
 "lag": 5.0,
 "last": "2026-11-01",
-"src": "alfred",
-"t": "2026-12-23T09:04:11"
+"src": "api",
+"t": "2026-12-23T20:02:08"
 },
 "CIVPART": {
 "est": 588,
@@ -161,283 +161,283 @@
 },
 "CPATAX": {
 "est": 138,
-"hash": "c7e406f54692c8ffe9d3759b82f693d6",
+"hash": "c5702f01bd8c587f7690c186b065eb83",
 "lag": 60.0,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:07:36"
+"src": "api",
+"t": "2026-12-23T20:04:25"
 },
 "CPIAUCSL": {
 "est": 305,
-"hash": "7c7b084ecb8e5b5c4250efa313b63dfc",
+"hash": "a6c336fea4d376a64569376f575d66e1",
 "lag": 12.0,
 "last": "2026-11-01",
-"src": "alfred",
-"t": "2026-12-23T09:03:40"
+"src": "api",
+"t": "2026-12-23T20:01:53"
 },
 "CPILFESL": {
 "est": 478,
-"hash": "6e5030ceb6f4ee57ccc392073f6e8c5a",
+"hash": "6c1ab0ebc719561c7ccf88fa3514eb77",
 "lag": 12.0,
 "last": "2026-11-01",
-"src": "alfred",
-"t": "2026-12-23T09:03:42"
+"src": "api",
+"t": "2026-12-23T20:01:54"
 },
 "CPROFIT": {
 "est": 118,
-"hash": "f0940af7034c1def7dc25cfabc0fff59",
+"hash": "31a535366527b99d7cf9066a066e73e8",
 "lag": 60.0,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:07:39"
+"src": "api",
+"t": "2026-12-23T20:04:27"
 },
 "CSUSHPINSA": {
 "est": 476,
-"hash": "e16fd1622bee5957a57efdae5cc1ce74",
+"hash": "d8dda42ccbbc06757e51e1608bcfa9ab",
 "lag": 58.0,
 "last": "2026-09-01",
-"src": "alfred",
-"t": "2026-12-23T09:05:22"
+"src": "api",
+"t": "2026-12-23T20:03:10"
 },
 "DFSARX1Q020SBEA": {
 "est": 71,
-"hash": "1d54154cce986efceedcdf7a3a4c9c20",
+"hash": "5bbeb1a4de596a16a27acb245395fe89",
 "lag": 29.0,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:05:34"
+"src": "api",
+"t": "2026-12-23T20:03:16"
 },
 "DGORDER": {
 "est": 496,
-"hash": "e2bba76797bd718bc9e33edd0c4b176c",
+"hash": "ac10056240e44880e1e3347fe8532eb8",
 "lag": 26.0,
 "last": "2026-11-01",
-"src": "alfred",
-"t": "2026-12-23T22:38:30"
+"src": "api",
+"t": "2026-12-23T20:04:22"
 },
 "DHLCRX1Q020SBEA": {
 "est": 71,
-"hash": "d25d9e3a62bc6c0ea33892c355504fcc",
+"hash": "71afd9e75286dfef45ead06b7033852c",
 "lag": 29.0,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:05:38"
+"src": "api",
+"t": "2026-12-23T20:03:18"
 },
 "DHUTRX1Q020SBEA": {
 "est": 71,
-"hash": "db6693593927ff9c2a58e767117268bb",
+"hash": "757bc6370d3d6250e9ef441fea48c906",
 "lag": 29.0,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:05:36"
+"src": "api",
+"t": "2026-12-23T20:03:17"
 },
 "DRCCLACBS": {
 "est": 80,
-"hash": "3ab6a695c29d9f69b88ec81365f6963c",
+"hash": "b5d441ffb54cb4e2407e97725cf9f114",
 "lag": 50,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:05:54"
+"src": "api",
+"t": "2026-12-23T20:03:27"
 },
 "DRSFRMACBS": {
 "est": 80,
-"hash": "73b006461efbd406d0cc5aa76e417176",
+"hash": "18fc9aaa6c23277aa196ab652b7e45b4",
 "lag": 50,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:06:02"
+"src": "api",
+"t": "2026-12-23T20:03:30"
 },
 "DRTSCILM": {
 "est": 147,
-"hash": "4a276ad47a64d4e813ef5f820ad711ce",
+"hash": "6ba7c9b102826872c64dc040a604d0c5",
 "lag": -56,
 "last": "2026-10-01",
-"src": "alfred",
-"t": "2026-12-23T09:07:32"
+"src": "api",
+"t": "2026-12-23T20:04:23"
 },
 "DSPIC96": {
 "est": 249,
-"hash": "8766768889bef21b34821d821d3c8d82",
+"hash": "d458a9ab6c401900d5e52736b2a34446",
 "lag": 29.0,
 "last": "2026-11-01",
-"src": "alfred",
-"t": "2026-12-24T00:12:06"
+"src": "api",
+"t": "2026-12-23T20:03:24"
 },
 "FDEFX": {
 "est": 77,
-"hash": "42a510aa15ebc6d172997ae80acdfb41",
+"hash": "d6ad1de52c063f26c5d37e87331b3317",
 "lag": 29.0,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:08:21"
+"src": "api",
+"t": "2026-12-23T20:04:47"
 },
 "FEDFUNDS": {
 "est": 508,
-"hash": "2fa373661a1ccb452b70ec0e56927ffa",
+"hash": "62fdd6ea7e9e69643c6222c187afa395",
 "lag": 1.0,
 "last": "2026-11-01",
-"src": "alfred",
-"t": "2026-12-23T09:04:17"
+"src": "api",
+"t": "2026-12-23T20:02:12"
 },
 "FGCE": {
 "est": 77,
-"hash": "70854af05c256567077ca1e4ab15d1b2",
+"hash": "d99c71dbd89c8b5fb9ffedc1e456967e",
 "lag": 29.0,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:08:17"
+"src": "api",
+"t": "2026-12-23T20:04:45"
 },
 "FNDEFX": {
 "est": 77,
-"hash": "db0b6f7a6dc79dc3f1d19f1df87755f1",
+"hash": "c4a9641ce0f96aef331ffe8c9c051f05",
 "lag": 29.0,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:08:24"
+"src": "api",
+"t": "2026-12-23T20:04:49"
 },
 "FRGSHPUSM649NCIS": {
 "est": 280,
-"hash": "1e55fee1cac253b038d60cc1a5de8df4",
+"hash": "2ac93dbbc246301e301079a229ca4bf4",
 "lag": 15.0,
 "last": "2026-11-01",
-"src": "alfred",
-"t": "2026-12-23T09:08:36"
+"src": "api",
+"t": "2026-12-23T20:04:54"
 },
 "GACDFSA066MSFRBPHI": {
 "est": 701,
-"hash": "50da98421f2b4f95ab3c27ee3a3f849d",
+"hash": "c7079fc18163542154770fd36750536a",
 "lag": -12.0,
 "last": "2026-12-01",
-"src": "alfred",
-"t": "2026-12-23T09:04:15"
+"src": "api",
+"t": "2026-12-23T20:02:11"
 },
 "GCE": {
 "est": 32,
-"hash": "8dede6dc19731d84663f5f24eb92dd7f",
+"hash": "096ddd6488c62663492e86fd643ff2c7",
 "lag": 29.0,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:08:12"
+"src": "api",
+"t": "2026-12-23T20:04:43"
 },
 "GDPC1": {
 "est": 178,
-"hash": "5da93123d561899a37642e988cb50819",
+"hash": "50a0e44f2f0d77afdaca3a1df5c16e5f",
 "lag": 29.0,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:04:13"
+"src": "api",
+"t": "2026-12-23T20:02:09"
 },
 "GFDEGDQ188S": {
 "est": 185,
-"hash": "a97119fc7dee5c6af77ed1071b995415",
+"hash": "d25794cd52cd6b27fd9d26e2572ce2b7",
 "lag": 63.0,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:08:30"
+"src": "api",
+"t": "2026-12-23T20:04:52"
 },
 "GPDI": {
 "est": 32,
-"hash": "dcf06052c99bc96dd618644023359827",
+"hash": "2d13d59605d6405b28229e1502152310",
 "lag": 29.0,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:06:39"
+"src": "api",
+"t": "2026-12-23T20:03:46"
 },
 "GPDIC1": {
 "est": 46,
-"hash": "2965f806a72e27485046bf31128dc340",
+"hash": "91e13ab300ddbf6a6096cfbd7aa2cca4",
 "lag": 29.0,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:06:20"
+"src": "api",
+"t": "2026-12-23T20:03:37"
 },
 "HOUST": {
 "est": 17,
-"hash": "fd99d7c40dc2dd1b9f060fb2782b98b2",
+"hash": "fe2d0342a3ab6a034a845afefea292e5",
 "lag": 18.0,
 "last": "2026-11-01",
-"src": "alfred",
-"t": "2026-12-24T00:10:58"
+"src": "api",
+"t": "2026-12-23T20:02:16"
 },
 "HSN1F": {
 "est": 437,
-"hash": "72c0fb323bfc52fd9083e76568827f6a",
+"hash": "9f796ecdcd708b313b7d1166d7d6a307",
 "lag": 25.0,
 "last": "2026-11-01",
-"src": "alfred",
-"t": "2026-12-24T00:11:01"
+"src": "api",
+"t": "2026-12-23T20:02:17"
 },
 "ICSA": {
 "est": 2211,
-"hash": "050a4769716fd2d81c56e6468b65524f",
+"hash": "b869358318b66ab730b2ad83e683aaab",
 "lag": 5.0,
 "last": "2026-12-12",
-"src": "alfred",
-"t": "2026-12-23T09:03:58"
+"src": "api",
+"t": "2026-12-23T20:02:02"
 },
 "IEABC": {
 "est": 60,
-"hash": "81056793c8637190e812abef80f9c5cb",
+"hash": "a78ae596e599805769abdb7a5f41a633",
 "lag": 81,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:07:47"
+"src": "api",
+"t": "2026-12-23T20:04:31"
 },
 "IIPASSEQ": {
 "est": 36,
-"hash": "92fb4d7d65915624785cfc795a5a97ae",
+"hash": "cd7df0d0088230be3dd313ae61704122",
 "lag": 89,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:08:00"
+"src": "api",
+"t": "2026-12-23T20:04:37"
 },
 "IIPDIREAMVQ": {
 "est": 36,
-"hash": "aff6cbbf6bbb9377b014b226b29f6d51",
+"hash": "d9294f376f14f59bb9d2d6c39932d872",
 "lag": 89,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:08:08"
+"src": "api",
+"t": "2026-12-23T20:04:41"
 },
 "IIPDIRELMVQ": {
 "est": 36,
-"hash": "9c7fcbd88b8fe1a5b39423323c14a029",
+"hash": "7eb9371ea4b1a35f739e0d4379cf491f",
 "lag": 89,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:08:10"
+"src": "api",
+"t": "2026-12-23T20:04:42"
 },
 "IIPLIABQ": {
 "est": 36,
-"hash": "08227de1850ebe1307a812c484a509a8",
+"hash": "30565cf8ef0c183479fe15726316130b",
 "lag": 89,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:08:02"
+"src": "api",
+"t": "2026-12-23T20:04:38"
 },
 "IIPPORTAQ": {
 "est": 36,
-"hash": "2ec81425873ec9be20b8a14433a4645c",
+"hash": "9e3958fc0f8c2259e190e89f02d105c7",
 "lag": 89,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:08:04"
+"src": "api",
+"t": "2026-12-23T20:04:39"
 },
 "IIPPORTLQ": {
 "est": 36,
-"hash": "99e80a6e35412ee19faa25c9acbc33c4",
+"hash": "a1b33a36ed6cab9c372a58b2e0b2c466",
 "lag": 89,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:08:06"
+"src": "api",
+"t": "2026-12-23T20:04:40"
 },
 "IIPUSNETIQ": {
 "est": 36,
-"hash": "b34c3760552375bba2e9cbbefbef8267",
+"hash": "bf923912b096a7ff3294ef26b7493caf",
 "lag": 89,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:07:58"
+"src": "api",
+"t": "2026-12-23T20:04:36"
 },
 "INDPRO": {
 "est": 95,
@@ -449,43 +449,43 @@
 },
 "ISRATIO": {
 "est": 588,
-"hash": "685f8d42de596d1eea3708a5f0d5e45b",
+"hash": "42b7802010ce0e4724c39de8ea3507a4",
 "lag": 46.0,
 "last": "2026-10-01",
-"src": "alfred",
-"t": "2026-12-23T09:07:41"
+"src": "api",
+"t": "2026-12-23T20:04:28"
 },
 "JTSHIL": {
 "est": 114,
-"hash": "3fc98d5ff398e1185700f2002e65d334",
+"hash": "b06af6e10d6a3e934d0cb0fa72826eb1",
 "lag": 37.0,
 "last": "2026-10-01",
-"src": "alfred",
-"t": "2026-12-23T09:04:05"
+"src": "api",
+"t": "2026-12-23T20:02:05"
 },
 "JTSJOL": {
 "est": 114,
-"hash": "028a6d6b9569f45e12f253017b847a96",
+"hash": "c80c68b8c163fe409571732f0387bfc2",
 "lag": 37.0,
 "last": "2026-10-01",
-"src": "alfred",
-"t": "2026-12-23T09:04:03"
+"src": "api",
+"t": "2026-12-23T20:02:04"
 },
 "JTSLDL": {
 "est": 114,
-"hash": "48d6dcaf1be62f314b4966cfa15d7400",
+"hash": "c685f3264adc2fe143a7d22db74538ef",
 "lag": 37.0,
 "last": "2026-10-01",
-"src": "alfred",
-"t": "2026-12-23T09:04:07"
+"src": "api",
+"t": "2026-12-23T20:02:06"
 },
 "JTSQUL": {
 "est": 114,
-"hash": "4a9665e48b2047c0904797eaa74bf99b",
+"hash": "667277f229971a4f68e419d5ccb1cc2f",
 "lag": 37.0,
 "last": "2026-10-01",
-"src": "alfred",
-"t": "2026-12-23T09:04:09"
+"src": "api",
+"t": "2026-12-23T20:02:07"
 },
 "M2SL": {
 "est": 251,
@@ -497,59 +497,59 @@
 },
 "M2V": {
 "est": 205,
-"hash": "9ed60958d43e1dc2e1fd19bd8047d7dc",
+"hash": "e7ed0589623f72bc655fc9e5a0317ba4",
 "lag": 28.5,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:06:10"
+"src": "api",
+"t": "2026-12-23T20:03:33"
 },
 "MICH": {
 "est": 296,
-"hash": "5a34ebc5afbc5739ff7523f81d718417",
+"hash": "5b68caff63f19033ef56be0a2bba7d37",
 "lag": -4.0,
 "last": "2026-11-01",
-"src": "alfred",
-"t": "2026-12-23T09:03:54"
+"src": "api",
+"t": "2026-12-23T20:02:00"
 },
 "MORTGAGE30US": {
 "est": 2046,
-"hash": "745537f2ccbbb704b0621ffaad2a88ef",
+"hash": "763e33a6802a197f99f25ac694843f84",
 "lag": 0.0,
 "last": "2026-12-17",
-"src": "alfred",
-"t": "2026-12-24T00:10:53"
+"src": "api",
+"t": "2026-12-23T20:02:13"
 },
 "MSPUS": {
 "est": 192,
-"hash": "78342dc810515beaf8872351b36935d9",
+"hash": "cb8cabaf2cdd279400fb9c2ca441b757",
 "lag": 26,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:05:19"
+"src": "api",
+"t": "2026-12-23T20:03:09"
 },
 "MTSDS133FMS": {
 "est": 418,
-"hash": "3da5af2289a4305bc68fc2bc896622fb",
+"hash": "2fde429fe8ff0d8fdcbe7a77d4144449",
 "lag": 12.0,
 "last": "2026-11-01",
-"src": "alfred",
-"t": "2026-12-23T09:08:28"
+"src": "api",
+"t": "2026-12-23T20:04:51"
 },
 "NETEXP": {
 "est": 202,
-"hash": "a3a88a9e6f2431a72801a12ffc2887ad",
+"hash": "da1b0c0a9fb82411cd64f1c5e151aaf6",
 "lag": 29.0,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:07:45"
+"src": "api",
+"t": "2026-12-23T20:04:30"
 },
 "NEWORDER": {
 "est": 347,
-"hash": "f371efd37be278ed19d9a168b88f855a",
+"hash": "d3ac64c86c9b38257aa7f06e788cc71d",
 "lag": 26.0,
 "last": "2026-11-01",
-"src": "alfred",
-"t": "2026-12-23T22:38:28"
+"src": "api",
+"t": "2026-12-23T20:04:21"
 },
 "PAYEMS": {
 "est": 195,
@@ -561,11 +561,11 @@
 },
 "PCE": {
 "est": 249,
-"hash": "0222716d7714ac6c3c2833e8c545f3d2",
+"hash": "8aa3de45099e923eb61adeabcc9d556a",
 "lag": 29.0,
 "last": "2026-11-01",
-"src": "alfred",
-"t": "2026-12-24T00:11:58"
+"src": "api",
+"t": "2026-12-23T20:03:11"
 },
 "PCEC96": {
 "est": 248,
@@ -577,11 +577,11 @@
 },
 "PCEDG": {
 "est": 249,
-"hash": "84b3858da55bef3bf27be8a10d4e5aec",
+"hash": "4a50380e4b82618b8f19eed034a8fe36",
 "lag": 29.0,
 "last": "2026-11-01",
-"src": "alfred",
-"t": "2026-12-24T00:12:01"
+"src": "api",
+"t": "2026-12-23T20:03:13"
 },
 "PCEND": {
 "est": 249,
@@ -593,203 +593,203 @@
 },
 "PCEPI": {
 "est": 497,
-"hash": "e594cf07db475de55720cb2e53487e6a",
+"hash": "d5ba3980f290f943d95028fd5e9cbed7",
 "lag": 29.0,
 "last": "2026-11-01",
-"src": "alfred",
-"t": "2026-12-24T00:10:46"
+"src": "api",
+"t": "2026-12-23T20:01:55"
 },
 "PCEPILFE": {
 "est": 497,
-"hash": "8350b70209dfda91c937e82330c54f36",
+"hash": "38476aaca59fe08f9f7e5051b9fa926c",
 "lag": 29.0,
 "last": "2026-11-01",
-"src": "alfred",
-"t": "2026-12-24T00:10:49"
+"src": "api",
+"t": "2026-12-23T20:01:56"
 },
 "PCESV": {
 "est": 32,
-"hash": "0866469c38099cc12ad3a575cd1fd956",
+"hash": "cf8adf44fd71dd6ab0793fb12f1bef44",
 "lag": 29.0,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:05:29"
+"src": "api",
+"t": "2026-12-23T20:03:14"
 },
 "PCESVC96": {
 "est": 46,
-"hash": "f3ad53b39c3a7e084bb497db0eb906bd",
+"hash": "d46a9ef31350d95afdbd9b6e5231c170",
 "lag": 29.0,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:05:32"
+"src": "api",
+"t": "2026-12-23T20:03:15"
 },
 "PCETRIM12M159SFRBDAL": {
 "est": 329,
-"hash": "b8ab84219a2157ee4fd237b74c504304",
+"hash": "fba63b1c3ecac0ee842d941fd90fe4c8",
 "lag": 29.0,
-"last": "2026-10-01",
-"src": "alfred",
-"t": "2026-12-24T00:10:51"
+"last": "2026-11-01",
+"src": "api",
+"t": "2026-12-23T20:01:57"
 },
 "PCTR": {
 "est": 599,
-"hash": "47fd0fc2b8892983d1a56e57ce0b2421",
+"hash": "351ed8920ab208efc69abe92abbd3b46",
 "lag": 29.0,
-"last": "2026-10-01",
-"src": "alfred",
-"t": "2026-12-23T09:06:06"
+"last": "2026-11-01",
+"src": "api",
+"t": "2026-12-23T20:03:32"
 },
 "PERMIT": {
 "est": 474,
-"hash": "6427f10dfb50a948952972a067bd80bd",
+"hash": "e2e239dcaea35b0000976c5375c0df73",
 "lag": 18.0,
 "last": "2026-11-01",
-"src": "alfred",
-"t": "2026-12-24T00:10:56"
+"src": "api",
+"t": "2026-12-23T20:02:14"
 },
 "PI": {
 "est": 239,
-"hash": "ba1de6503b92c8bab5e1c6627f31f107",
+"hash": "67bc7c46dac633d9e95dd5aabc8904fd",
 "lag": 29.0,
-"last": "2026-10-01",
-"src": "alfred",
-"t": "2026-12-23T09:05:47"
+"last": "2026-11-01",
+"src": "api",
+"t": "2026-12-23T20:03:22"
 },
 "PNFI": {
 "est": 77,
-"hash": "eeb4b3c56e2c8fc92249c5ddb20b2c5c",
+"hash": "4bb14a1aa1a1c011fd9421cfbf956a04",
 "lag": 29.0,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T22:37:57"
+"src": "api",
+"t": "2026-12-23T20:03:47"
 },
 "PNFIC1": {
 "est": 73,
-"hash": "76e1f8bbceb7d42534c37a515b9b964a",
+"hash": "b5bac61dee6d00167bfe64fcf94ec018",
 "lag": 29.0,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:06:22"
+"src": "api",
+"t": "2026-12-23T20:03:38"
 },
 "PPIFIS": {
 "est": 50,
-"hash": "6584388d219555b1df79b9532e5a14e5",
+"hash": "2b4ed1e75a4199316e48b470d85b4b2b",
 "lag": 13.0,
 "last": "2026-11-01",
-"src": "alfred",
-"t": "2026-12-23T09:03:50"
+"src": "api",
+"t": "2026-12-23T20:01:58"
 },
 "PRFI": {
 "est": 77,
-"hash": "654355d5ce6b4731c06312312110d709",
+"hash": "1bbaa24d1b2daedfb8012086383e1082",
 "lag": 29.0,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:06:44"
+"src": "api",
+"t": "2026-12-23T20:03:48"
 },
 "PRFIC1": {
 "est": 73,
-"hash": "7a15431860a8cceaa34570f3170736b5",
+"hash": "c2b53302e666bfc9d966893c1a1c3065",
 "lag": 29.0,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:06:24"
+"src": "api",
+"t": "2026-12-23T20:03:39"
 },
 "PSAVERT": {
 "est": 455,
-"hash": "8aa3e1babf2a6cd2b3c5bd0ae1b76c5d",
+"hash": "f296f2df30cd26c19054d6467d35294f",
 "lag": 29.0,
 "last": "2026-11-01",
-"src": "alfred",
-"t": "2026-12-24T00:12:09"
+"src": "api",
+"t": "2026-12-23T20:03:25"
 },
 "REVOLSL": {
 "est": 345,
-"hash": "72d1914241b6d087519a1652d0789e54",
+"hash": "94fe212455fa064ef91fcf3cbb419b62",
 "lag": 38.0,
 "last": "2026-10-01",
-"src": "alfred",
-"t": "2026-12-23T09:05:57"
+"src": "api",
+"t": "2026-12-23T20:03:28"
 },
 "RRSFS": {
 "est": 112,
-"hash": "0d69571bcb6733040ed1e34b5aa632dc",
+"hash": "bc5ee4f4be6b8c359cece6c3b20c8a78",
 "lag": 15.0,
 "last": "2026-11-01",
-"src": "alfred",
-"t": "2026-12-23T09:05:45"
+"src": "api",
+"t": "2026-12-23T20:03:21"
 },
 "RSAFS": {
 "est": 112,
-"hash": "388bbbb0878ad79344460923a91f0e91",
+"hash": "a8fd9179ef1f08779f291359f0ba7aaf",
 "lag": 15.0,
 "last": "2026-11-01",
-"src": "alfred",
-"t": "2026-12-23T09:05:40"
+"src": "api",
+"t": "2026-12-23T20:03:19"
 },
 "RSFSXMV": {
 "est": 112,
-"hash": "73c9ed6c1f6b6d5c48c4c8c48034f1c0",
+"hash": "1777446590bbdb070544c3b73cb5f90c",
 "lag": 15.0,
 "last": "2026-11-01",
-"src": "alfred",
-"t": "2026-12-23T09:05:42"
+"src": "api",
+"t": "2026-12-23T20:03:20"
 },
 "SLCE": {
 "est": 77,
-"hash": "8073dac2a9f7bd32726c8918fc2a7d7d",
+"hash": "576bc7b5cd44d0612890aba5a32f47cf",
 "lag": 29.0,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:08:19"
+"src": "api",
+"t": "2026-12-23T20:04:46"
 },
 "TCU": {
 "est": 357,
-"hash": "0183480b783400b4c2dbe03c12245d48",
+"hash": "4708e151bac570569b5e363a5f1bda5d",
 "lag": 16.0,
 "last": "2026-11-01",
-"src": "alfred",
-"t": "2026-12-23T09:07:34"
+"src": "api",
+"t": "2026-12-23T20:04:24"
 },
 "TDSP": {
 "est": 77,
-"hash": "688d5f5595dd2cf3188bc96eb0374a79",
+"hash": "ef05cbb6f537f2bb7c51ddec7bab2633",
 "lag": 83.0,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:05:52"
+"src": "api",
+"t": "2026-12-23T20:03:26"
 },
 "TNWBSHNO": {
 "est": 239,
-"hash": "199d7ae786909060704d69c135bd7367",
+"hash": "020a8cea8d9da940e92beb3852fa552f",
 "lag": 70,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:06:00"
+"src": "api",
+"t": "2026-12-23T20:03:29"
 },
 "UMCSENT": {
 "est": 382,
-"hash": "98c280904e001bd43f200cd6f8018238",
+"hash": "8518cd92ac72b9a0770a3510d2db13de",
 "lag": -4.0,
 "last": "2026-11-01",
-"src": "alfred",
-"t": "2026-12-23T09:06:04"
+"src": "api",
+"t": "2026-12-23T20:03:31"
 },
 "UNRATE": {
 "est": 145,
-"hash": "125d29fae21c3fd710a57b2aa8c9c493",
+"hash": "eb74132bae9a9ac96b4bc3fe2ac9a11f",
 "lag": 5.0,
 "last": "2026-11-01",
-"src": "alfred",
-"t": "2026-12-23T09:03:56"
+"src": "api",
+"t": "2026-12-23T20:02:01"
 },
 "USALOLITOAASTSAM": {
 "est": 760,
-"hash": "abdbf4cc73c156628c48c6413c15df1b",
+"hash": "24053deb9213d8a5bcc7a48dda59b260",
 "lag": 15,
 "last": "2026-11-01",
-"src": "alfred",
-"t": "2026-12-23T09:06:17"
+"src": "api",
+"t": "2026-12-23T20:03:36"
 },
 "USGOVT": {
 "est": 273,
@@ -801,58 +801,58 @@
 },
 "W006RC1Q027SBEA": {
 "est": 262,
-"hash": "cbf157c2292af5542b68902423c85d10",
+"hash": "d0250e2727c839580cb7e5b572c8443b",
 "lag": 60,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:08:26"
+"src": "api",
+"t": "2026-12-23T20:04:50"
 },
 "WPSFD4131": {
 "est": 493,
-"hash": "8546b8966bb0cc1e017287db3e5902d2",
+"hash": "7ae4a9ddb209a22feb32de608de1265d",
 "lag": 13.0,
 "last": "2026-11-01",
-"src": "alfred",
-"t": "2026-12-23T09:03:52"
+"src": "api",
+"t": "2026-12-23T20:01:59"
 },
 "WTREGEN": {
 "est": 1197,
-"hash": "ffcf93f4824e2fa093e221329d7a27d9",
+"hash": "56922205d7402ac24b49abd6646e83c2",
 "lag": 1.0,
 "last": "2026-12-16",
-"src": "alfred",
-"t": "2026-12-23T09:08:34"
+"src": "api",
+"t": "2026-12-23T20:04:53"
 },
 "Y001RC1Q027SBEA": {
 "est": 269,
-"hash": "058783d6635bd816dba22ec6975415cb",
+"hash": "df4d91bd2131af0a9109e20f6c8e279d",
 "lag": 28.5,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:06:53"
+"src": "api",
+"t": "2026-12-23T20:03:52"
 },
 "Y001RX1Q020SBEA": {
 "est": 61,
-"hash": "a5d7202a76c3377baa82c41bc5da1cba",
+"hash": "9cea76c4c5ed5069e4f06d73a1f0dc39",
 "lag": 28.5,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:06:33"
+"src": "api",
+"t": "2026-12-23T20:03:43"
 },
 "Y033RC1Q027SBEA": {
 "est": 269,
-"hash": "38bf8ada8f1ef9f36da2d99061da9317",
+"hash": "f18ffd4af1cc4d6e21eb09cb4521c00b",
 "lag": 28.5,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:06:48"
+"src": "api",
+"t": "2026-12-23T20:03:50"
 },
 "Y033RX1Q020SBEA": {
 "est": 61,
-"hash": "2a9b7c1c6c42f9659f33eb385e6f99a8",
+"hash": "278802782aabcfcbab98828cf0fc005e",
 "lag": 28.5,
 "last": "2026-07-01",
-"src": "alfred",
-"t": "2026-12-23T09:06:29"
+"src": "api",
+"t": "2026-12-23T20:03:41"
 }
 }
