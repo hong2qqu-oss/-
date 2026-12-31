@@ -1,16 +1,6 @@
 {
  "events": [
   {
-   "id": "BOJ_OPINION|release|2026-12-28",
-   "tag": "BOJ_OPINION",
-   "kind": "release",
-   "name": "일본은행 주요 의견 (12/18 회의)",
-   "at": "2026-12-27T23:50:00Z",
-   "kst": "2026-12-28 08:50",
-   "note": "",
-   "est": false
-  },
-  {
    "id": "CASESHILLER|release|2026-12-29",
    "tag": "CASESHILLER",
    "kind": "release",
@@ -302,5 +292,5 @@
   }
  ],
  "fail": [],
- "updated": "2026-12-30T00:08:19Z"
+ "updated": "2026-12-31T01:14:33Z"
 }
