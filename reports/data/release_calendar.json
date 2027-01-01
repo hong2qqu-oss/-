@@ -1,26 +1,6 @@
 {
  "events": [
   {
-   "id": "CASESHILLER|release|2026-12-29",
-   "tag": "CASESHILLER",
-   "kind": "release",
-   "name": "케이스실러 주택가격",
-   "at": "2026-12-29T14:00:00Z",
-   "kst": "2026-12-29 23:00",
-   "note": "",
-   "est": false
-  },
-  {
-   "id": "CONF|release|2026-12-29",
-   "tag": "CONF",
-   "kind": "release",
-   "name": "컨퍼런스보드 소비자신뢰",
-   "at": "2026-12-29T15:00:00Z",
-   "kst": "2026-12-30 00:00",
-   "note": "발표 규칙으로 잡은 날짜",
-   "est": true
-  },
-  {
    "id": "FOMC_MINUTES|release|2026-12-30",
    "tag": "FOMC_MINUTES",
    "kind": "release",
@@ -59,6 +39,16 @@
    "kst": "2027-01-07 22:30",
    "note": "",
    "est": false
+  },
+  {
+   "id": "BOK|release|2027-01-14",
+   "tag": "BOK",
+   "kind": "release",
+   "name": "한국은행 금통위 기준금리 결정",
+   "at": "2027-01-14T01:00:00Z",
+   "kst": "2027-01-14 10:00",
+   "note": "오전 10시 무렵",
+   "est": true
   },
   {
    "id": "CLAIMS|release|2027-01-14",
@@ -161,6 +151,16 @@
    "est": true
   },
   {
+   "id": "BOK_MINUTES|release|2027-02-02",
+   "tag": "BOK_MINUTES",
+   "kind": "release",
+   "name": "금통위 의사록 (1/14 회의)",
+   "at": "2027-02-02T07:00:00Z",
+   "kst": "2027-02-02 16:00",
+   "note": "회의 2주 뒤 첫 화요일 규칙",
+   "est": true
+  },
+  {
    "id": "ADP|release|2027-02-03",
    "tag": "ADP",
    "kind": "release",
@@ -241,6 +241,16 @@
    "est": true
   },
   {
+   "id": "BOK|release|2027-02-25",
+   "tag": "BOK",
+   "kind": "release",
+   "name": "한국은행 금통위 기준금리 결정",
+   "at": "2027-02-25T01:00:00Z",
+   "kst": "2027-02-25 10:00",
+   "note": "오전 10시 무렵",
+   "est": true
+  },
+  {
    "id": "CLAIMS|release|2027-02-25",
    "tag": "CLAIMS",
    "kind": "release",
@@ -289,8 +299,28 @@
    "kst": "2027-03-11 22:30",
    "note": "",
    "est": false
+  },
+  {
+   "id": "BOK_MINUTES|release|2027-03-16",
+   "tag": "BOK_MINUTES",
+   "kind": "release",
+   "name": "금통위 의사록 (2/25 회의)",
+   "at": "2027-03-16T07:00:00Z",
+   "kst": "2027-03-16 16:00",
+   "note": "회의 2주 뒤 첫 화요일 규칙",
+   "est": true
+  },
+  {
+   "id": "FOMC|release|2027-03-17",
+   "tag": "FOMC",
+   "kind": "release",
+   "name": "FOMC 금리 결정 (경제전망 포함)",
+   "at": "2027-03-17T18:00:00Z",
+   "kst": "2027-03-18 03:00",
+   "note": "의장 기자회견 30분 뒤",
+   "est": false
   }
  ],
  "fail": [],
- "updated": "2026-12-31T01:14:33Z"
+ "updated": "2026-12-31T21:20:39Z"
 }
